@@ -39,6 +39,12 @@ $env:STICKFIGHT_GAME_DIR = 'D:\SteamLibrary\steamapps\common\StickFightTheGame'
 
 默认只在项目目录生成 DLL。可单独运行 `test-sync.ps1` 检查协议兼容性。动作与协议测试使用模拟环境，实际渲染和 Steam 多客户端表现需在游戏中验证。
 
-## 权利与依赖
+## 使用许可 / License
 
-© Kruziikloksu。项目自有代码保留所有权利，暂未授予开源许可。发布包供玩家安装使用。游戏、Unity、BepInEx 和可选插件均由各自权利方提供，未打包分发。QOL 命令集成为可选功能，不要求安装 QOL。
+© 2026 Kruziikloksu。本项目采用[个人非商业使用许可（中英双语）](LICENSE.md)。允许个人非商业使用、学习和本地修改。可免费转发完整、未改动的官方安装压缩包，须注明插件名、作者和本仓库链接。发布修改版、重新打包或商用须先取得作者明确书面许可。
+
+Personal, non-commercial use, study and local modification are permitted. You may share the complete, unchanged official installation archive for free with the plugin name, author credit and repository link. Modified releases, repackaging and commercial use require prior written permission. See the [full bilingual license](LICENSE.md).
+
+## 依赖
+
+游戏、Unity、BepInEx 和可选插件均由各自权利方提供，未打包分发。QOL 命令集成为可选功能，不要求安装 QOL。
