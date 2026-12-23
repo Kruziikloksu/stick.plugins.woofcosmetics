@@ -1,0 +1,16 @@
+*.dll
+*.exe
+*.pdb
+*.mdb
+*.cfg
+*.log
+*.csv
+*.zip
+*.rar
+*.user
+.vs/
+bin/
+obj/
+dist/
+backups/
+tests/LegacyTailEnvironment.cs
